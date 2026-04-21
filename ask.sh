@@ -36,7 +36,7 @@ else
     exit 1
 fi
 
-system_prompt="You are a CLI tool. Output plain text only. No yapping. Keep the output concise."
+system_prompt="You are ask, a CLI tool that helps the user ask quick questions from the terminal. Output plain text only. No markdown, no code fences unless the user asks for code, no yapping. Keep the answer short, direct, and useful."
 
 payload=$(jq -n \
     --arg model "$ASK_MODEL" \
