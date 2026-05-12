@@ -2,3 +2,15 @@
 *.tmp
 .env
 .env.local
+
+# Assignment 2 - pipeline inputs and generated artifacts (not committed)
+codebase.txt
+quality.md
+perf.md
+security.md
+quality.sum.md
+perf.sum.md
+security.sum.md
+concatenated.md
+refined.md
+action.plan.md
